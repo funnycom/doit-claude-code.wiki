@@ -8,7 +8,8 @@
 
 클로드 코드는 같은 프롬프트를 입력해도 결과가 조금씩 다르게 나올 수 있다는 점, 참고 부탁드려요!
 
-## 💬 참고하세요
+---
+***💬 참고하세요***
 
 - 프롬프트 관련 질문이나 코드 관련 궁금한 점은 [Discussions - 질문/답변](https://github.com/funnycom/doit-claude-code/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80)에 남겨주세요.
 - 책 내용의 오탈자나 오류는 [Issues](https://github.com/funnycom/doit-claude-code/issues)로 제보해 주세요.
